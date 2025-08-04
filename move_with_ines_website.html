@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move with Inés</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --main-color: #D9BBA9;
+      --accent-color: #8C6A5D;
+      --background: #FDFCFB;
+      --text-color: #333;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--background);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--main-color);
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: bold;
+    }
+    section.hero {
+      background-image: url('https://images.unsplash.com/photo-1589987607627-294e0c99ed04?fit=crop&w=1200');
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      max-width: 600px;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .programs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 1.5rem;
+    }
+    .card-content h3 {
+      margin-bottom: 0.5rem;
+    }
+    .btn {
+      background: var(--accent-color);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: var(--main-color);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Move with Inés</h1>
+    <nav>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#programas">Programas</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Pause. Breathe. Move.<br>Reconecta con tu cuerpo y tu energía femenina.</h2>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre mí</h2>
+    <p>Soy Inés, instructora de barre, movimiento consciente y bienestar femenino. Mi misión es ayudarte a reconectar con tu cuerpo, ganar fuerza desde la calma y crear una rutina que te inspire cada día.</p>
+  </section>
+
+  <section id="programas">
+    <h2>Programas y Retos</h2>
+    <div class="programs">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" alt="Reto Glúteos">
+        <div class="card-content">
+          <h3>Reto Glúteos 7 Días</h3>
+          <p>Activa y fortalece tu centro desde casa con una rutina intensa pero suave.</p>
+          <a class="btn" href="#">Comprar</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef" alt="Curso Barre">
+        <div class="card-content">
+          <h3>Curso Barre Funcional</h3>
+          <p>Fusión de técnica y flow. Barre para fortalecer, alinear y conectar cuerpo y mente.</p>
+          <a class="btn" href="#">Comprar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <h2>Eventos & Talleres</h2>
+    <p>Muy pronto: MindBody Bilbao, sesiones especiales y workshops de journaling + movimiento.</p>
+    <a class="btn" href="#">Reserva tu plaza</a>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes dudas o quieres colaborar? Escríbeme o sígueme en Instagram.</p>
+    <p>Email: hola@movewithines.com</p>
+    <p>Instagram: <a href="https://instagram.com/movewithines" target="_blank">@movewithines</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Move with Inés. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
